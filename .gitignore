@@ -1,0 +1,9 @@
+/perfil_navegador/
+__pycache__/
+*.py[cod]
+*.zip
+*.webm
+*.mp4
+.env*
+Thumbs.db
+desktop.ini

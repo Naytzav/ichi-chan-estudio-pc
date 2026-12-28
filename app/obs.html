@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>Ichi-chan · OBS</title>
+<style>
+  html,body { margin:0; overflow:hidden; background:transparent; }
+  canvas { display:block; width:100vw; height:100vh; object-fit:contain; }
+</style>
+<canvas width="720" height="1280"></canvas>
+<script>
+  const ctx = document.querySelector('canvas').getContext('2d');
+  async function actualizar() {
+    let espera = 32;
+    try {
+      const res = await fetch('/obs-frame');
+      if (res.status !== 200) throw Error();
+      const imagen = await createImageBitmap(await res.blob());
+      ctx.globalCompositeOperation = 'copy';
+      ctx.drawImage(imagen, 0, 0);
+      imagen.close();
+    } catch {
+      ctx.clearRect(0, 0, 720, 1280);
+      espera = 300;
+    }
+    setTimeout(actualizar, espera);
+  }
+  actualizar();
+</script>
+</html>

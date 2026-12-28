@@ -1,0 +1,29 @@
+ICHI-CHAN ESTUDIO PARA COMPUTADORA (Windows)
+
+Cómo abrirla
+- Doble clic en el acceso directo «Ichi-chan Estudio» del escritorio (o en «lanzador.pyw» dentro de esta carpeta).
+- Se abre una ventana propia de Chrome. La primera vez pide permiso para la cámara: pulsa «Permitir».
+- Para salir, cierra la ventana. El servidor interno se apaga solo.
+
+Qué usa
+- La cámara web de la computadora y la tarjeta gráfica del PC para el seguimiento (motor web de MediaPipe).
+- Todo corre en esta computadora: la app solo se sirve dentro del propio PC (dirección 127.0.0.1).
+  Lo único que se descarga de internet son las voces de Ichi-chan, la primera vez que se usan.
+- Necesita Python (ya está instalado en este PC) y Chrome o Edge.
+
+Grabar
+- «Grabar» descarga el video en la carpeta de Descargas.
+
+Carpetas
+- «app»: la aplicación (la misma de la versión de teléfono).
+- «perfil_navegador»: se crea sola; guarda el permiso de la cámara, los ajustes y la calibración. Si la borras, todo vuelve a como de fábrica.
+
+Las imágenes y voces hechas con IA se etiquetan como IA en TikTok.
+
+OBS Studio y PNG
+- Abre Ichi-chan, pulsa OBS y luego «Activar modo OBS». Copia la URL del panel.
+- En OBS Studio agrega una fuente Navegador, deja «Archivo local» desmarcado y pega la URL.
+- Usa ancho 720 y alto 1280. Coloca la fuente encima del juego o del fondo.
+- Mantén el estudio abierto y visible. Puedes cerrar el cuadro de opciones. La cuadrícula, los controles y la cámara quedan fuera de la fuente. El audio se configura por separado.
+- Al desactivar el modo, la fuente queda vacía en unos dos segundos. Si cambia el puerto, vuelve a copiar la URL.
+- Para una imagen fija con transparencia, pulsa «Guardar PNG» y agrega el archivo como fuente Imagen.
